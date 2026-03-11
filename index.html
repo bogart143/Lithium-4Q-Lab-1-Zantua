@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Checkout Calculator</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Ross Imeelie M. Zantua">
+    </head>
+    <body>
+        <form name="customer-form" action="checkout.html" onsubmit="return validateForm()">
+            <label for="customer">Name:</label>
+            <input type="text" name="customer" id="customer" required>
+       
+            <br>
+
+            <h2>Grocery Items:</h2>
+
+            <label for ="item_1">How many pack/s of Tender Juicy Hotdog would you like to purchase? (P180 per pack)</label>
+            <input type ="number" name="item_1" id="item_1" min="0" required step="0">
+
+            <br><br>
+
+            <label for ="item_2">How many pack/s of Chilimansi Pancit Canton would you like to purchase? (P10 per pack)</label>
+            <input type ="number" name="item_2" id="item_2" min="0" required step="0">
+
+            <br><br>
+
+            <label for ="payment">How much money do you have for the payment?</label>
+            <input type ="number" name="payment" id="payment" required step="0">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+
+        <script src="index.js"></script>
+    </body>
+</html>
